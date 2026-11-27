@@ -14,3 +14,4 @@ contracts/lib/
 **/*private*key*.json
 .env
 .env.*
+contracts/broadcast/

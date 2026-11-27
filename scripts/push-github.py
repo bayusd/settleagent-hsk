@@ -14,7 +14,8 @@ GH = ["python3", os.path.expanduser("~/workspace/custom-connectors/custom.github
 REPO = "bayusd/settleagent-hsk"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-EXCLUDE_DIRS = {"node_modules", "data", "data-anvil", "out", "cache", "lib", ".git", ".keys"}
+EXCLUDE_DIRS = {"node_modules", "data", "data-anvil", "out", "cache", ".git", ".keys"}
+EXCLUDE_PATHS = {"contracts/lib", "contracts/broadcast"}
 EXCLUDE_FILES = {".DS_Store"}
 
 
@@ -39,6 +40,8 @@ def collect():
                 continue
             full = os.path.join(dirpath, f)
             rel = os.path.relpath(full, ROOT)
+            if any(rel == p or rel.startswith(p + os.sep) for p in EXCLUDE_PATHS):
+                continue
             files.append((rel, full))
     return sorted(files)
 
