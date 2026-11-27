@@ -1,6 +1,6 @@
 # SettleAgent — DoraHacks BUIDL submit payload (copy-paste ready)
 
-> Status: DRAFT — fill the bracketed fields after the live testnet demo.
+> Status: READY — live testnet demo done 28 Nov 2026 ~05:23 WIB (3/3 settlements finalized on-chain). Video rendered 89.6s, 1.8 MB.
 > Submit via DoraHacks: https://dorahacks.io/hackathon/hskchainseoul/detail
 > Deadline: Wednesday 3 Dec 2026, 11:00 WIB. Demo Day 5 Dec (online OK), results 6 Dec.
 
@@ -43,16 +43,19 @@ https://github.com/bayusd/settleagent-hsk
 
 ## Demo video
 
-[PENDING — render after the live testnet demo]
-Raw link format: https://raw.githubusercontent.com/bayusd/settleagent-hsk/main/demo/settleagent-demo.mp4
+https://raw.githubusercontent.com/bayusd/settleagent-hsk/main/demo/settleagent-demo.mp4 (89.6s, 1280×720, 1.8 MB — rendered from live testnet data)
 
 ## Live deployment (testnet)
 
 - Network: HSK Chain testnet (chain 133) — https://testnet.hsk.xyz
 - Explorer: https://testnet-explorer.hskchain.net
-- Token: [PENDING — SettleUSD address after testnet deploy]
-- SettlementReceipt: [PENDING — address after testnet deploy]
-- Settlement txs: [PENDING — see DEPLOY-RESULT.md in the repo]
+- Token: SettleUSD (sUSD) `0xbA68Bc16a439a4df3498e008D9D55bc24231DbA5` — https://testnet-explorer.hskchain.net/address/0xbA68Bc16a439a4df3498e008D9D55bc24231DbA5
+- SettlementReceipt: `0x83FdE742898644F0FD693e9F465923065B5b763E` — https://testnet-explorer.hskchain.net/address/0x83FdE742898644F0FD693e9F465923065B5b763E
+- Settlement txs (all status 1, `payment-finalized` — full detail in DEPLOY-RESULT.md):
+  - 0x1b47976694b1c6b2c6b04f4ef3f0f28976452346185113bf28750ada5cca9545 (receipt 0x49f7dc3416b916940cd2fe592c2cfe083e227e53d3cb73323fe47876ac863fad)
+  - 0xdd9fe7ecf1b56796e749bca8e370572d6fa14f09c3512331b6cac29d6405805b (receipt 0xaba78f4b38de5f05f39bc3c1dfd62f8c5cc4f32a7889683950d3a7fdac64570a)
+  - 0xf6d64cb3df7fcec6fdea615ee43ee2015ac5741ae3785d36c0808f2dc8589f8c (receipt 0xab4106a13bdef2a19d9f0a068820cd1c4ea5f6e54d068069671a402ced1d702c)
+- Source verification on explorer: attempted — explorer API timed out (both in deploy script and manual retry); contracts deployed with on-chain code verified via `cast code` + all 6 receipts status 1.
 
 ## Contact
 
@@ -66,8 +69,8 @@ Raw link format: https://raw.githubusercontent.com/bayusd/settleagent-hsk/main/d
 
 ## Checklist before submit
 
-- [ ] Live testnet deploy done (needs tHSK — see blocker note in the parent report)
-- [ ] DEPLOY-RESULT.md filled with real tx hashes
-- [ ] Demo video rendered (≤3 min) and pushed to demo/settleagent-demo.mp4
-- [ ] README links verified (repo, explorer, video)
+- [x] Live testnet deploy done (28 Nov 2026 ~05:23 WIB — 3/3 settlements finalized)
+- [x] DEPLOY-RESULT.md filled with real tx hashes
+- [x] Demo video rendered (89.6s, ≤3 min) and pushed to demo/settleagent-demo.mp4
+- [x] README links verified (repo, explorer, video)
 - [ ] Submit BUIDL on DoraHacks before 3 Dec 2026 11:00 WIB

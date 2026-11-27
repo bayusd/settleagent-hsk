@@ -10,6 +10,9 @@ Built for the **HSK Chain Horizon Hackathon (Seoul, DoraHacks)** — **Track 2: 
 
 Live demo: **3 consecutive settlements, all finalized on-chain** (see [`DEPLOY-RESULT.md`](DEPLOY-RESULT.md)).
 
+- **Demo video (89.6s):** [`demo/settleagent-demo.mp4`](demo/settleagent-demo.mp4) — rendered from the live testnet run.
+- **Deployed contracts (HSK testnet, chain 133):** SettleUSD `0xbA68Bc16a439a4df3498e008D9D55bc24231DbA5`, SettlementReceipt `0x83FdE742898644F0FD693e9F465923065B5b763E` — [explorer](https://testnet-explorer.hskchain.net).
+
 ## Architecture
 
 ```
