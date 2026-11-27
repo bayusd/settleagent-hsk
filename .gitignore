@@ -1,0 +1,16 @@
+node_modules/
+dist/
+data/
+data-anvil/
+contracts/out/
+contracts/cache/
+contracts/lib/
+*.log
+.DS_Store
+# Keys and secrets — NEVER commit these. Testnet keys live in
+# ~/workspace/hsk-horizon/.keys/ (mode 600) and are loaded at runtime.
+.keys/
+**/*.pem
+**/*private*key*.json
+.env
+.env.*

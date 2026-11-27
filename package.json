@@ -1,0 +1,22 @@
+{
+  "name": "settleagent-hsk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SettleAgent: A2A agent payments on HSK Chain testnet via the HSP (HashKey Settlement Platform) protocol",
+  "scripts": {
+    "gateway": "tsx gateway/src/gateway.ts",
+    "seller": "tsx agents/seller.ts",
+    "buyer": "tsx agents/buyer.ts",
+    "demo": "tsx scripts/demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0"
+  }
+}
